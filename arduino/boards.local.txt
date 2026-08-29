@@ -1,0 +1,35 @@
+# DCO4 USB product names for Arduino IDE / arduino-cli (Earle Philhower core).
+# Install next to boards.txt, then restart the IDE:
+#   ~/.arduino15/packages/rp2040/hardware/rp2040/<version>/boards.local.txt
+#
+# Tools → USB Name → DCO4 Screen / Input / DCO4-REBORN / VoiceAux
+# Tools → USB Stack → Adafruit TinyUSB
+#
+# arduino-cli equivalent (no menu needed):
+#   --build-property 'build.usb_manufacturer="DCO4"'
+#   --build-property 'build.usb_product="DCO4 Screen"'
+
+menu.usbname=USB Name
+
+rpipico.menu.usbname.default=Pico (default)
+rpipico.menu.usbname.default.build.usb_manufacturer="Raspberry Pi"
+rpipico.menu.usbname.default.build.usb_product="Pico"
+rpipico.menu.usbname.dco4_screen=DCO4 Screen
+rpipico.menu.usbname.dco4_screen.build.usb_manufacturer="DCO4"
+rpipico.menu.usbname.dco4_screen.build.usb_product="DCO4 Screen"
+rpipico.menu.usbname.dco4_input=DCO4 Input
+rpipico.menu.usbname.dco4_input.build.usb_manufacturer="DCO4"
+rpipico.menu.usbname.dco4_input.build.usb_product="DCO4 Input"
+rpipico.menu.usbname.dco4_voiceaux=DCO4 VoiceAux
+rpipico.menu.usbname.dco4_voiceaux.build.usb_manufacturer="DCO4"
+rpipico.menu.usbname.dco4_voiceaux.build.usb_product="DCO4 VoiceAux"
+rpipico.menu.usbname.dco4_reborn=DCO4-REBORN
+rpipico.menu.usbname.dco4_reborn.build.usb_manufacturer="DCO4"
+rpipico.menu.usbname.dco4_reborn.build.usb_product="DCO4-REBORN"
+
+rpipico2.menu.usbname.default=Pico 2 (default)
+rpipico2.menu.usbname.default.build.usb_manufacturer="Raspberry Pi"
+rpipico2.menu.usbname.default.build.usb_product="Pico 2"
+rpipico2.menu.usbname.dco4_reborn=DCO4-REBORN
+rpipico2.menu.usbname.dco4_reborn.build.usb_manufacturer="DCO4"
+rpipico2.menu.usbname.dco4_reborn.build.usb_product="DCO4-REBORN"

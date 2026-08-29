@@ -1,14 +1,31 @@
 {
 	"folders": [
 		{
-			"path": "."
+			"path": ".",
+			"name": "DCO4-REBORN"
 		},
 		{
-			"path": "../DCO/DCO4_DCO"
+			"path": "DCO",
+			"name": "DCO (Pico 2)"
 		},
 		{
-			"path": "ADSR_Bezier"
+			"path": "MAINBOARD-CONTROLLER",
+			"name": "Mainboard (STM32H750)"
+		},
+		{
+			"path": "INPUT-CONTROLLER",
+			"name": "Input (Pico)"
+		},
+		{
+			"path": "SCREEN-CONTROLLER/RP2040_SCREEN_CONTROLLER_LVGL_LOVEYANGFX",
+			"name": "Screen (Pico)"
+		},
+		{
+			"path": "VOICE-AUX",
+			"name": "Voice-Aux (Pico)"
 		}
 	],
-	"settings": {}
+	"settings": {
+		"platformio-ide.useBuiltinPIOCore": true
+	}
 }
