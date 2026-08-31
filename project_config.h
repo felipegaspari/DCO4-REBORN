@@ -41,9 +41,10 @@
 #define DCO_MCU_WEACT_RP2040  1
 #define DCO_MCU_PICO          2
 #define DCO_MCU_PICO2         3
+#define DCO_MCU_WEACT_RP2350  4
 
 #ifndef DCO_MCU_BOARD
-#define DCO_MCU_BOARD 2
+#define DCO_MCU_BOARD 3
 #endif
 
 // RANGE PWM wrap (DCO DIV_COUNTER). Analog duty = level / wrap. Change this
