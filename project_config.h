@@ -53,4 +53,9 @@
 #define RANGE_PWM_WRAP 14000
 #endif
 
+// PW PWM wrap (DCO DIV_COUNTER_PW). 2048 = 11-bit effective wrap (256 hw wrap x 8-step DMA dither).
+#ifndef PW_PWM_WRAP
+#define PW_PWM_WRAP 2048
+#endif
+
 #endif  // PROJECT_CONFIG_H
