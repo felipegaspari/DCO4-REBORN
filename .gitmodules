@@ -55,3 +55,7 @@
 	path = DCO-SHARED-LIBRARIES
 	url = https://github.com/felipegaspari/DCO-SHARED-LIBRARIES.git
 	branch = main
+[submodule "DCO6"]
+	path = DCO6
+	url = https://github.com/felipegaspari/DCO6.git
+	branch = RC2-DCO6
